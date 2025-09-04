@@ -9,11 +9,30 @@
   </head>
   <body>
     <nav>
-      <a href="/">Home</a>
-      <a href="/page2.html" aria-current="page">Other page</a>
+      <a href="/">Innlogging</a>
+      <a href="/page2.html" aria-current="page">Ny Post</a>
+      <a href="/page3.html">Oversikt</a>
     </nav>
     <main>
-      <h1>My other page</h1>
+      <form action="">
+        <h1>Legg til en ny blogg-post</h1>
+        <label for="">Tittel:</label><br>
+        <input type="text"><br>
+
+        <label for="">Bloggteksten:</label><br>
+        <textarea cols="60" rows="10" placeholder="Lorem ipsum, dolor sit amet consectetur adipisicing elit. At cupiditate quibusdam animi quod cum voluptatem quaerat suscipit accusantium neque amet?"></textarea><br>
+
+        <label for="">Publiseringsdato:</label><br>
+        <input type="datetime-local"><br>
+
+        <label for="">Privat eller Offentlig?</label><br>
+        <label for="">Privat</label>
+        <input type="radio" name="privacy" id="pri1">
+        <label for="">Offentlig</label>
+        <input type="radio" name="privacy" id="pri2"><br><br>
+
+        <input type="submit" value="Lagre ny post">
+      </form>
     </main>
   </body>
 </html>
